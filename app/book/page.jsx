@@ -60,7 +60,7 @@ export default function BookPage() {
             // Wait for animation (500ms) then redirect
             setTimeout(() => {
               window.location.href = "/";
-            }, 500);
+            }, 6000);
           } else {
             toast.error("Payment verification failed!");
           }

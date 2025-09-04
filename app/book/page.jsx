@@ -51,7 +51,7 @@ export default function BookPage() {
 
           if (result.success) {
             toast.success(`Booking confirmed! Ticket ID sent to your Gmail`, {
-              duration: 3000,
+              duration: 6000,
             });
 
             // Start fade-out animation
